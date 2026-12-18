@@ -97,9 +97,8 @@ For more details, visit [here](https://jsoup.org/cookbook/extracting-data/select
 The second field is optional, and it's default value is `text`. You can assign *ownText*(direct text), *src*, *href*, and 
 any other exist attr-name in your html tree to it. Just run the junit test code for more detail.
 
-# Who uses Fruit ?
- 1. [V2er - A Nice V2EX App.](https://v2er.app)
-    
+# Who uses Fruit?
+1. [V2er](https://v2er.app) uses Fruit in its Android app for V2EX.
 
 # Download
 * Maven
